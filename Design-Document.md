@@ -5,7 +5,7 @@
 [Anyone looking for local food and drink deals.]
 ​
 ## Experience
-[Users will open the app and turn on notifications to see the closest deals within a mile from them and also browse through other current deals near them.]
+[Users will open the app and turn on notifications to see the closest deals within a mile from them and also browse through other current deals in the area.]
 ​
 # Technical
 ## Models
