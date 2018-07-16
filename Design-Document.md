@@ -1,5 +1,5 @@
 # BuzzDeals
-​[BuzzDeals will notify you of food and drink deals currently happening within your area.]
+​[BuzzDeals will notify you of food and drink deals currently available within your area.]
 
 ## Audience
 [Anyone looking for local food and drink deals.]
