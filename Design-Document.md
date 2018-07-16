@@ -1,11 +1,11 @@
 # BuzzDeals
-​[BuzzDeals will notify you of on-the-spot food and drinks deals within your area.]
+​[BuzzDeals will notify you of food and drinks deals currently happening within your area.]
 
 ## Audience
 [Anyone looking for local food and drink deals.]
 ​
 ## Experience
-A user opens the app... [complete this thought]
+A user opens the app
 ​
 # Technical
 ## Models
