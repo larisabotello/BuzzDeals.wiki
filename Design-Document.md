@@ -10,6 +10,11 @@
 # Technical
 ## Models
 [What data are we dealing with? What classes will we create for that data?]
+-Deals Core Data model
+ -thumbnailImage: UIImage
+ -Name: String
+ -Price: Double
+ -Description: String
 ​
 ## Views
 [What custom views do we need to create? Include pictures of your prototypes/sketches!]
