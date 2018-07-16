@@ -13,14 +13,19 @@
 -Deals Core Data model
  -thumbnailImage: UIImage
  -Name: String
- -Price: Double
+ -Original Price: Double
+ -Discount: Double
  -Description: String
+ -Specific Location: Specific amount of miles away
+ -Location: String
 ​
 ## Views
 [What custom views do we need to create? Include pictures of your prototypes/sketches!]
 ​
 ## Controllers
 [What controllers will we need? What will they do?]
+-ViewController
+-NavigationController: Navigate through the app referencing the bottom toolbar
 ​
 ## Other
 [Any other frameworks / things we will need? Helpers? Services?]
