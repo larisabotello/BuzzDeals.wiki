@@ -1,9 +1,7 @@
-# My App Name
-[1-2 sentence description of the app]
-​[BuzzDeal will notify you of on-the-spot food and drinks deals within your area.]
+# BuzzDeals
+​[BuzzDeals will notify you of on-the-spot food and drinks deals within your area.]
 
 ## Audience
-[Who cares/uses it? why?]
 [Anyone looking for local food and drink deals.]
 ​
 ## Experience
