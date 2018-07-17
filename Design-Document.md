@@ -10,7 +10,8 @@
 # Technical
 ## Models
 [What data are we dealing with? What classes will we create for that data?]
-####Deals Core Data model
+
+Deals Core Data model
  - thumbnailImage: UIImage
  - Business Name: String
  - Original Price: Double
