@@ -5,19 +5,18 @@
 [Anyone looking for local food and drink deals.]
 ​
 ## Experience
-[Users will open the app and turn on notifications to see the closest deals within a mile from them and also browse through other current deals in the area.]
+[Users will open the app and turn on notifications to see the closest deals within .2 miles from them and also browse through other current deals in the area.]
 ​
 # Technical
 ## Models
 [What data are we dealing with? What classes will we create for that data?]
 -Deals Core Data model
  -thumbnailImage: UIImage
- -Name: String
+ -Business Name: String
  -Original Price: Double
- -Discount: Double
+ -Discount(Price/Savings): Double
  -Description: String
- -Specific Location: Specific amount of miles away
- -Location: String
+ -Address: Exact business location
 ​
 ## Views
 [What custom views do we need to create? Include pictures of your prototypes/sketches!]
@@ -26,6 +25,7 @@
 [What controllers will we need? What will they do?]
 -ViewController
 -NavigationController: Navigate through the app referencing the bottom toolbar
+-LoginViewController
 ​
 ## Other
 [Any other frameworks / things we will need? Helpers? Services?]
