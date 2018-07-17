@@ -10,13 +10,13 @@
 # Technical
 ## Models
 [What data are we dealing with? What classes will we create for that data?]
--Deals Core Data model
- -thumbnailImage: UIImage
- -Business Name: String
- -Original Price: Double
- -Discount(Price/Savings): Double
- -Description: String
- -Address: Exact business location
+####Deals Core Data model
+ - thumbnailImage: UIImage
+ - Business Name: String
+ - Original Price: Double
+ - Discount(Price/Savings): Double
+ - Description: String
+ - Address: Exact business location
 ​
 ## Views
 [What custom views do we need to create? Include pictures of your prototypes/sketches!]
