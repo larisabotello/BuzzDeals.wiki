@@ -24,10 +24,10 @@ Deals Core Data model
 ​
 ## Controllers
 [What controllers will we need? What will they do?]
-- ViewController
-- NavigationController: Navigate through the app referencing the bottom toolbar
-- LoginViewController
-​
+- LoginViewController: Logging in or signing up for an account
+- NavigationController: Navigate through the app home screen, search bar, settings
+- SettingsViewController: Choose to Log out of the app or to set the radius of getting deals from restaurants
+-SearchBarViewController: Search for a specific restaurant in the user's area
 ## Other
 [Any other frameworks / things we will need? Helpers? Services?]
 - Location API
