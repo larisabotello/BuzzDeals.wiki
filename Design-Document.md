@@ -24,9 +24,9 @@ Deals Core Data model
 ​
 ## Controllers
 [What controllers will we need? What will they do?]
--ViewController
--NavigationController: Navigate through the app referencing the bottom toolbar
--LoginViewController
+- ViewController
+- NavigationController: Navigate through the app referencing the bottom toolbar
+- LoginViewController
 ​
 ## Other
 [Any other frameworks / things we will need? Helpers? Services?]
