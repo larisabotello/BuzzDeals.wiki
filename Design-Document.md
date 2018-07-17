@@ -30,24 +30,27 @@ Deals Core Data model
 ​
 ## Other
 [Any other frameworks / things we will need? Helpers? Services?]
+- Location API
+- Groupon API for Deals?
 ​
-# Weekly Milestone
-## Week 4 - Usable Build
+# Daily Milestone
+## Day 1 - Monday
 [List of tasks needed to be complete before you can start user testing]
-- task 1
-- task 2
-- task 3
-- [...]
+- Design Document
+- Set up project: Install CocoaPods & Connect Firebase
+- Add project to Github: Add contributors
 ​
-## Week 5 - Finish Features
+## Day 2 - Tuesday
 [List of tasks to complete the implementation of features]
-- task 1
-- task 2
-- task 3
-- [...]
-​
-## Week 6 - Polish
-[List of tasks needed to polish and ship to the app store]
+- Login/Sign Up
+- Log Out
+- Home Page
+- Settings Page
+- Search Page?
+- Connect Groupon API or import deals data
+- Connect Location API
+
+## Day 3 - Wednesday
 - task 1
 - task 2
 - task 3
