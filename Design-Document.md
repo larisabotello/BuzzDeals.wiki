@@ -20,7 +20,7 @@ Deals Core Data model
  - Address: Exact business location
 ​
 ## Views
-[What custom views do we need to create? Include pictures of your prototypes/sketches!]
+![PaperPrototype](https://github.com/larisabotello/BuzzDeals/blob/master/BuzzDealsPaperPrototype.jpg)
 ​
 ## Controllers
 [What controllers will we need? What will they do?]
